@@ -68,4 +68,4 @@ Summary saved to 'investment_summary.txt'
 - Add a GUI using `tkinter`
 
 ## 👤 Author
-Shanky Singh — B.Tech CSE (AI), CodeAlpha Python Programming Intern
+Shashank Singh — B.Tech CSE (AI), CodeAlpha Python Programming Intern
